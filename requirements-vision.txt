@@ -1,0 +1,5 @@
+-r requirements.txt
+pillow>=10.1
+torch
+open_clip_torch
+opencv-python>=4.5

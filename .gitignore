@@ -1,0 +1,16 @@
+# Only track project source, documentation and dependency lists.
+*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/requirements-vision.txt
+!/run_pipeline.py
+!/evaluate_pipeline.py
+!/docs/
+!/docs/*.md
+!/pipeline/
+!/pipeline/**/
+!/pipeline/**/*.py
+!/computer_vision/
+!/computer_vision/*.py
+/tests/
